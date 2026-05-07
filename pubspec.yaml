@@ -1,0 +1,32 @@
+name: project_uts_shafwan
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  # Package untuk navigasi bawah yang modern
+  salomon_bottom_bar: ^3.3.2
+  # Package untuk memunculkan pesan singkat (Toast)
+  fluttertoast: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Bagian Assets: Pastikan file fotonya sudah kamu masukkan ke folder assets
+  assets:
+    - assets/cover.jpeg
+    - assets/profile.jpeg
+    
